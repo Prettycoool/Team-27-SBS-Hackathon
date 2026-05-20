@@ -15,6 +15,20 @@ This pipeline provides:
 
 ---
 
+## Key Features
+
+- **Rotterdam Gap Flag** — Amber warning for the 28.2% of confirmed PCOS patients that Rotterdam criteria misses. Flags atypical presentations for further investigation.
+- **Phenotype Subtyping** — Classifies PCOS-positive patients into Phenotype A/B/C/D or Atypical, each with distinct clinical profiles and treatment implications.
+- **Parallel Comorbidity Alerts** — Runs differential diagnosis for ALL patients. When PCOS is detected, flags concurrent conditions (hypothyroidism, hyperprolactinemia, Cushing's, endometriosis risk).
+- **Age-Aware Diagnostic Adjustment** — Applies heightened sensitivity for ages 26–30 (peak Rotterdam miss rate 35.8%) and adolescent-adjusted criteria for under-18 patients.
+- **Diagnostic Delay Calculator** — Shows average time-to-diagnosis per phenotype (Atypical: 4.2 years, Phenotype D: 3.8 years) and estimated years saved with early detection.
+- **Longitudinal Risk Trajectory** — Per-phenotype risk multipliers for T2 Diabetes, Metabolic Syndrome, Cardiovascular Disease, Depression/Anxiety, and Infertility.
+- **Doctor's Note OCR** — Paste any clinical note and DIANA auto-fills 19+ form fields instantly using Groq LLaMA 4 Scout. Requires free API key from console.groq.com.
+- **SHAP Explainability** — Top contributing factors shown in plain English, aligned to Rotterdam criteria categories.
+- **scRNA-seq Molecular Validation** — Feature importance validated against 69,833 single cells from 10 PCOS and 2 endometriosis patients.
+
+---
+
 ## How It Works
 
 ### Stage 1 — PCOS Binary Classifier
