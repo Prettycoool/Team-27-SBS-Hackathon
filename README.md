@@ -36,7 +36,7 @@ Explainability is provided by SHAP values, with feature importance grouped by th
 
 ### Stage 2 — Differential Diagnosis (Not-PCOS only)
 
-Patients who clear Stage 1 are assessed by two parallel mechanisms:
+Stage 2 runs in parallel for ALL patients regardless of PCOS result. When PCOS is detected, the flags appear as Comorbidity Alerts — checking for concurrent conditions. When PCOS is not detected, the flags appear as Differential Diagnosis — suggesting alternative conditions.
 
 **A) Rule-based clinical flags**
 
