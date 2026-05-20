@@ -140,6 +140,15 @@ DIANA is a full-stack clinical decision support interface built with React + Fas
 ```bash
 # From project root
 pip install -r backend/requirements.txt
+```
+
+Create `backend/.env` with your Groq API key:
+```
+GROQ_API_KEY=your_key_here
+```
+Free key available at console.groq.com — no credit card required. Without this key, the Doctor's Note OCR feature will be unavailable but the rest of the app works normally.
+
+```bash
 python -m uvicorn backend.main:app --reload --port 8000
 # API runs at http://localhost:8000
 # Docs available at http://localhost:8000/docs
